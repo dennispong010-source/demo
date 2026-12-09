@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Git_Hub_prova/Git_Hub_prova.vcxproj" />
+</Solution>
